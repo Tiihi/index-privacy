@@ -1,6 +1,6 @@
 # Datenschutzerklärung für Index
 
-Stand: 30. Dezember 2026
+Stand: 31. Dezember 2026
 
 Index ist eine App für iOS und Android, mit der du dein Krafttraining aufzeichnest. Deine Daten bleiben auf deinem Gerät. Die App hat kein Benutzerkonto, keine Werbung und kein Tracking, und sie sendet keine Daten an den Entwickler.
 
@@ -14,12 +14,6 @@ E-Mail: tim.heinzemann@icloud.com
 Index speichert, was du eingibst: Übungen, Vorlagen, Workouts mit Gewichten, Wiederholungen, Zeiten und Notizen sowie deine Einstellungen. Dazu kommen technische Angaben, die die App für ihre Funktionen braucht, zum Beispiel für die Live-Aktivität.
 
 Diese Daten liegen nur im Speicher der App auf deinem Gerät. Der Entwickler hat keinen Zugriff darauf. Sie dienen allein dazu, dir dein Training und dessen Auswertung anzuzeigen.
-
-## Health auf dem iPhone
-
-Mit deiner Erlaubnis meldet Index während eines Workouts eine Trainingssitzung bei Apple Health an. So bleibt die App im Hintergrund aktiv, und die Live-Aktivität wechselt pünktlich. Index liest keine Daten aus Health und speichert dort keine.
-
-Du kannst die Erlaubnis jederzeit in den Einstellungen von iOS zurücknehmen. Die Anzeige wechselt dann nach einer Pause etwas später.
 
 ## Mitteilungen
 
