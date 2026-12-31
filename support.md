@@ -15,9 +15,9 @@ Bei einem Fehler helfen mir diese Angaben: dein iPhone-Modell, die Version von i
 
 ## Häufige Fragen
 
-### Die Live-Aktivität wechselt nach der Pause zu spät
+### Die Live-Aktivität zeigt nach dem Ende der Pause noch die Pause
 
-Dafür braucht Index die Erlaubnis für Trainings in Health. Du findest sie in den Einstellungen des iPhones unter Apps → Health → Datenzugriff & Geräte → Index. Index liest keine Daten aus Health und speichert dort keine.
+Das ist so gewollt. Die Pause bleibt stehen und die Zeit läuft weiter, bis du auf „Satz starten“ tippst, nach dem letzten Satz auf „Überspringen“. Du kannst den nächsten Satz auch direkt in der App abhaken.
 
 ### Die Live-Aktivität erscheint nicht
 
