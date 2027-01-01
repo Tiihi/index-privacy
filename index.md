@@ -1,6 +1,6 @@
 # Datenschutzerklärung für Index
 
-Stand: 31. Dezember 2026
+Stand: 1. Januar 2027
 
 Index ist eine App für iOS und Android, mit der du dein Krafttraining aufzeichnest. Deine Daten bleiben auf deinem Gerät. Die App hat kein Benutzerkonto, keine Werbung und kein Tracking, und sie sendet keine Daten an den Entwickler.
 
@@ -11,9 +11,9 @@ E-Mail: tim.heinzemann@icloud.com
 
 ## Welche Daten die App speichert
 
-Index speichert, was du eingibst: Übungen, Vorlagen, Workouts mit Gewichten, Wiederholungen, Zeiten und Notizen sowie deine Einstellungen. Dazu kommen technische Angaben, die die App für ihre Funktionen braucht, zum Beispiel für die Live-Aktivität.
+Index speichert, was du eingibst: Übungen, Vorlagen, Workouts mit Gewichten, Wiederholungen, Zeiten und Notizen, dein Körpergewicht mit Datum sowie deine Einstellungen. Dazu kommen technische Angaben, die die App für ihre Funktionen braucht, zum Beispiel für die Live-Aktivität.
 
-Diese Daten liegen nur im Speicher der App auf deinem Gerät. Der Entwickler hat keinen Zugriff darauf. Sie dienen allein dazu, dir dein Training und dessen Auswertung anzuzeigen.
+Diese Daten liegen nur im Speicher der App auf deinem Gerät. Der Entwickler hat keinen Zugriff darauf. Sie dienen allein dazu, dir dein Training und dessen Auswertung sowie die Entwicklung deines Körpergewichts anzuzeigen.
 
 ## Mitteilungen
 
@@ -27,7 +27,7 @@ Mit deiner Erlaubnis zeigt Index Mitteilungen an, zum Beispiel am Ende einer Pau
 
 ## App Store und Google Play
 
-Beim Laden der App verarbeiten Apple oder Google Daten in eigener Verantwortung. Sie können dem Entwickler zusammengefasste Statistiken und, wenn du dem zugestimmt hast, Absturzberichte bereitstellen. Deine Trainingsdaten stellt Index dafür nicht bereit.
+Beim Laden der App verarbeiten Apple oder Google Daten in eigener Verantwortung. Sie können dem Entwickler zusammengefasste Statistiken und, wenn du dem zugestimmt hast, Absturzberichte bereitstellen. Deine Trainingsdaten und dein Körpergewicht stellt Index dafür nicht bereit.
 
 ## Daten löschen
 
